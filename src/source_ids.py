@@ -1,6 +1,65 @@
 source_id = {}
 source_id['source_id'] = {}
 
+key = 'C3S-XCH4-v4-6'
+source_id['source_id'][key] = {}
+source_id['source_id'][key]['source_name'] = 'C3S XCH4'
+source_id['source_id'][key]['source_label'] = 'C3S-XCH4'
+source_id['source_id'][key]['release_year'] = '2024'
+source_id['source_id'][key]['source_description'] = 'Copernicus Climate Change Service merged satellite-derived column-average dry-air mole fraction of atmospheric methane'
+source_id['source_id'][key]['source_version_number'] = '4.6'
+source_id['source_id'][key]['institution_id'] = 'IUP-UB'
+source_id['source_id'][key]['region'] = ['global']
+source_id['source_id'][key]['source_type'] = 'satellite_retrieval'
+source_id['source_id'][key]['source_variables'] = ['xch4']
+
+key = 'C3S-XCO2-v4-6'
+source_id['source_id'][key] = {}
+source_id['source_id'][key]['source_name'] = 'C3S XCO2'
+source_id['source_id'][key]['source_label'] = 'C3S-XCO2'
+source_id['source_id'][key]['release_year'] = '2024'
+source_id['source_id'][key]['source_description'] = 'Copernicus Climate Change Service merged satellite-derived column-average dry-air mole fraction of atmospheric carbon dioxide'
+source_id['source_id'][key]['source_version_number'] = '4.6'
+source_id['source_id'][key]['institution_id'] = 'IUP-UB'
+source_id['source_id'][key]['region'] = ['global']
+source_id['source_id'][key]['source_type'] = 'satellite_retrieval'
+source_id['source_id'][key]['source_variables'] = ['xco2']
+
+key = 'AI-upscaling-0-30cm-cSoil-1-0'
+source_id['source_id'][key] = {}
+source_id['source_id'][key]['source_name'] = 'AI upscaling 0-30 cm cSoil'
+source_id['source_id'][key]['source_label'] = 'AI-upscaling-0-30cm-cSoil'
+source_id['source_id'][key]['release_year'] = '2024'
+source_id['source_id'][key]['source_description'] = 'Upscaled 0-30 cm soil organic carbon stock for the United States using multivariate geographic clustering and machine learning'
+source_id['source_id'][key]['source_version_number'] = '1'
+source_id['source_id'][key]['institution_id'] = 'EmoryU'
+source_id['source_id'][key]['region'] = ['north_america']
+source_id['source_id'][key]['source_type'] = 'AI_upscaling'
+source_id['source_id'][key]['source_variables'] = ['cSoil0to30cm']
+
+key = 'AI-upscaling-0-100cm-cSoil-1-0'
+source_id['source_id'][key] = {}
+source_id['source_id'][key]['source_name'] = 'AI upscaling 0-100 cm cSoil'
+source_id['source_id'][key]['source_label'] = 'AI-upscaling-0-100cm-cSoil'
+source_id['source_id'][key]['release_year'] = '2024'
+source_id['source_id'][key]['source_description'] = 'Upscaled 0-100 cm soil organic carbon stock for the United States using multivariate geographic clustering and machine learning'
+source_id['source_id'][key]['source_version_number'] = '1'
+source_id['source_id'][key]['institution_id'] = 'EmoryU'
+source_id['source_id'][key]['region'] = ['north_america']
+source_id['source_id'][key]['source_type'] = 'AI_upscaling'
+source_id['source_id'][key]['source_variables'] = ['cSoil0to100cm']
+key = 'ESACCI-SCFG-MODIS-v4-0'
+source_id['source_id'][key] = {}
+source_id['source_id'][key]['source_name'] = 'ESACCI-SCFG-MODIS'
+source_id['source_id'][key]['source_label'] = 'ESACCI-SCFG-MODIS'
+source_id['source_id'][key]['release_year'] = '2025'
+source_id['source_id'][key]['source_description'] = 'Snow Cover Fraction on Ground (SCFG) derived from Terra MODIS data from the ESA SNOW CCI Climate Data Record version 4.0'
+source_id['source_id'][key]['source_version_number'] = 'v4-0'
+source_id['source_id'][key]['institution_id'] = 'ENVEO'
+source_id['source_id'][key]['region'] = ['global_land']
+source_id['source_id'][key]['source_type'] = 'satellite_retrieval'
+source_id['source_id'][key]['source_variables'] = ['sncfg','sncfv','sncfgsd','sncfvsd']
+
 key = 'ESACCI-LST-IRMGP-3-0-0'
 source_id['source_id'][key] = {}
 source_id['source_id'][key]['source_name'] = 'ESACCI-LST-IRMGP'
@@ -72,4 +131,3 @@ source_id['source_id'][key]['institution_id'] = 'CRU-UEA'
 source_id['source_id'][key]['region'] = ['global']
 source_id['source_id'][key]['source_type'] = 'gridded_insitu'
 source_id['source_id'][key]['source_variables'] = ['tastosanom']
-
