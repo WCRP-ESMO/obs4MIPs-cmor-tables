@@ -33,18 +33,33 @@
             ],
             "source_version_number":"V3"
         },
-        "AI-upscaling-cSoil-1-0":{
+        "AI-upscaling-0-100cm-cSoil-1-0":{
             "institution_id":"EmoryU",
             "region":[
-                "contiguous_united_states"
+                "north_america"
             ],
             "release_year":"2024",
-            "source_description":"Upscaling soil organic carbon measurements at the continental scale using multivariate clustering analysis and machine learning",
-            "source_label":"AI-upscaling-cSoil",
-            "source_name":"AI upscaling cSoil",
+            "source_description":"Upscaled 0-100 cm soil organic carbon stock for the United States using multivariate geographic clustering and machine learning",
+            "source_label":"AI-upscaling-0-100cm-cSoil",
+            "source_name":"AI upscaling 0-100 cm cSoil",
             "source_type":"AI_upscaling",
             "source_variables":[
-                "cSoil"
+                "cSoil0to100cm"
+            ],
+            "source_version_number":"1"
+        },
+        "AI-upscaling-0-30cm-cSoil-1-0":{
+            "institution_id":"EmoryU",
+            "region":[
+                "north_america"
+            ],
+            "release_year":"2024",
+            "source_description":"Upscaled 0-30 cm soil organic carbon stock for the United States using multivariate geographic clustering and machine learning",
+            "source_label":"AI-upscaling-0-30cm-cSoil",
+            "source_name":"AI upscaling 0-30 cm cSoil",
+            "source_type":"AI_upscaling",
+            "source_variables":[
+                "cSoil0to30cm"
             ],
             "source_version_number":"1"
         },
@@ -225,7 +240,7 @@
             "source_description":"Copernicus Climate Change Service merged satellite-derived column-average dry-air mole fraction of atmospheric methane",
             "source_label":"C3S-XCH4",
             "source_name":"C3S XCH4",
-            "source_type":"satellite_blended",
+            "source_type":"satellite_retrieval",
             "source_variables":[
                 "xch4"
             ],
@@ -240,7 +255,7 @@
             "source_description":"Copernicus Climate Change Service merged satellite-derived column-average dry-air mole fraction of atmospheric carbon dioxide",
             "source_label":"C3S-XCO2",
             "source_name":"C3S XCO2",
-            "source_type":"satellite_blended",
+            "source_type":"satellite_retrieval",
             "source_variables":[
                 "xco2"
             ],
@@ -921,10 +936,12 @@
             "source_description":"Snow Cover Fraction on Ground (SCFG) derived from Terra MODIS data from the ESA SNOW CCI Climate Data Record version 4.0",
             "source_label":"ESACCI-SCFG-MODIS",
             "source_name":"ESACCI-SCFG-MODIS",
-            "source_type":"satellite_blended",
+            "source_type":"satellite_retrieval",
             "source_variables":[
                 "sncfg",
-                "sncfv"
+                "sncfgsd",
+                "sncfv",
+                "sncfvsd"
             ],
             "source_version_number":"v4-0"
         },
@@ -2873,21 +2890,6 @@
                 "tasmin"
             ],
             "source_version_number":"1.0"
-        },
-        "wang2024-cSoil-v2":{
-            "institution_id":"EmoryU",
-            "region":[
-                "contiguous_united_states"
-            ],
-            "release_year":"2024",
-            "source_description":"Upscaling soil organic carbon measurements at the continental scale using multivariate clustering analysis and machine learning",
-            "source_label":"wang2024-cSoil",
-            "source_name":"wang2024 cSoil",
-            "source_type":"AI_upscaling",
-            "source_variables":[
-                "cSoil"
-            ],
-            "source_version_number":"2"
         }
     }
 }
